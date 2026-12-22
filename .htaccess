@@ -6,6 +6,9 @@
 # Disable directory indexing
 Options -Indexes
 
+# Block access to hidden files and .git directory
+RedirectMatch 404 /\.git
+
 # Set default character encoding
 AddDefaultCharset UTF-8
 
